@@ -8,3 +8,4 @@ Document de specificații tehnice pentru **VLC media player**.
 - Ghid Git și GitHub
 
 Autor: Dedov David, grupa P-2522
+Profesoară: Nebunelea Diana
